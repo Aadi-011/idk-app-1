@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Things To Do Before I Die</title>
+    <meta name="description" content="A beautiful bucket list tracker to record and achieve your life goals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-default">
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="glass-panel">
+            <div class="header-top">
+                <h1>100 Things To Do</h1>
+                <div class="theme-selector">
+                    <label for="theme-select" class="sr-only">Choose Theme</label>
+                    <select id="theme-select">
+                        <option value="theme-default">Nebula Dark</option>
+                        <option value="theme-sunset">Sunset Glow</option>
+                        <option value="theme-ocean">Deep Ocean</option>
+                        <option value="theme-light">Glass Light</option>
+                    </select>
+                </div>
+            </div>
+            <p class="subtitle">Your ultimate bucket list tracker</p>
+            
+            <div class="progress-container">
+                <div class="progress-stats">
+                    <span id="completed-count">0</span> / <span id="total-limit">100</span> Achieved
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="progress-bar"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="add-item-section glass-panel">
+                <h2>Add New Goal</h2>
+                <form id="add-goal-form">
+                    <div class="form-group">
+                        <input type="text" id="goal-input" placeholder="What do you want to achieve?" required autocomplete="off" maxlength="150">
+                        <select id="category-select" required>
+                            <option value="Travel">Travel</option>
+                            <option value="Experience">Experience</option>
+                            <option value="Skill">Skill</option>
+                            <option value="Health">Health</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <button type="submit" id="add-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="filters">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Travel">Travel</button>
+                <button class="filter-btn" data-filter="Experience">Experience</button>
+                <button class="filter-btn" data-filter="Skill">Skill</button>
+                <button class="filter-btn" data-filter="Health">Health</button>
+                <button class="filter-btn" data-filter="Other">Other</button>
+            </section>
+
+            <section class="goals-container">
+                <ul id="goals-list" class="goals-list">
+                    <!-- Goals will be injected here via JavaScript -->
+                </ul>
+                <div id="empty-state" class="empty-state hidden">
+                    <div class="empty-icon">✨</div>
+                    <h3>No goals found</h3>
+                    <p>Time to dream big and add something to your list!</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="glass-panel">
+            <p>Make every moment count.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
